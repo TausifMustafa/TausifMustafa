@@ -125,3 +125,17 @@ I enjoy working with data, finding patterns and building tools that make informa
 **Core Concepts**
 
 `SQL` `ETL` `Data Cleaning` `Data Validation` `REST APIs` `OOP`
+
+## 05 / activity.log
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TausifMustafa/TausifMustafa/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TausifMustafa/TausifMustafa/output/pacman-contribution-graph.svg">
+    <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/TausifMustafa/TausifMustafa/output/pacman-contribution-graph.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>A little arcade nostalgia, powered by my GitHub contributions.</sub>
+</p>
