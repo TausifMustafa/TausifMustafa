@@ -32,6 +32,8 @@ I enjoy working with data, finding patterns and building tools that make informa
 
 <sub>Jan 2023 – Aug 2026 · AER ST60 reporting batteries; not all Alberta production. <a href="https://github.com/TausifMustafa/alberta-energy-intelligence/blob/main/docs/powerbi_production_performance.md">Source and validation notes</a>. The banner uses the documented Jan–Aug 2026 top-ten gas volume ranking.</sub>
 
+<sub>Independent educational project using AER ST60 data. Not affiliated with or endorsed by the Alberta Energy Regulator.</sub>
+
 ## 03 / selected projects
 
 ### [Alberta Energy Intelligence](https://github.com/TausifMustafa/alberta-energy-intelligence)
@@ -46,9 +48,9 @@ I enjoy working with data, finding patterns and building tools that make informa
     <td width="55%">
       <strong>Data engineering · Business intelligence</strong>
       <br><br>
-      A Python/PostgreSQL analytics pipeline for processing public Alberta energy reporting data, with validation, reconciliation and Power BI dashboards for production, flaring and venting analysis.
+      An end-to-end analytics pipeline transforming public Alberta energy reporting data into validated datasets, operational KPIs and interactive Power BI dashboards.
       <br><br>
-      Built data ingestion, quality checks, SQL-based reporting layers and interactive dashboards using documented AER ST60 reporting data.
+      Built reusable Python ingestion, automated data-quality checks, PostgreSQL reporting layers and dashboards for production, flaring and venting analysis.
       <br><br>
       <code>Python</code> <code>pandas</code> <code>SQL</code> <code>PostgreSQL</code> <code>Power BI</code>
       <br><br>
