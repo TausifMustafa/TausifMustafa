@@ -79,7 +79,7 @@ I enjoy working with data, finding patterns and building tools that make informa
       <br><br>
       <sub>Personal copy of a university team project.</sub>
       <br><br>
-      <a href="https://github.com/TausifMustafa/Focus-Wrapped">Explore project ↗</a>
+      <a href="https://tausifmustafa.github.io/Focus-Wrapped/"><strong>Live Demo ↗</strong></a> · <a href="https://github.com/TausifMustafa/Focus-Wrapped">View Repository ↗</a>
     </td>
   </tr>
 </table>
